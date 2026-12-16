@@ -50,5 +50,5 @@ Mensajería y llamadas en tiempo real basada en comunidades. Trabajo final de la
 
 ## Otros proyectos
 
-- **[Sukha](https://github.com/Fabribrollo/Sukha)**: tienda online para un comercio familiar, con Astro, Hono y Cloudflare: pagos con Mercado Pago, panel de administración y editor visual de la portada.
+- **[Sukha](https://github.com/Fabribrollo/Sukha)**: tienda online con Astro, Hono y Cloudflare: pagos con Mercado Pago, panel de administración y editor visual de la portada.
 - **[POS](https://github.com/Fabribrollo/POS)**: punto de venta de escritorio para indumentaria.
