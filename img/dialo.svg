@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="ui-monospace,Consolas,monospace">
+<style>.t{fill:#eef0f5;font-size:16px;font-weight:700;text-anchor:middle}.s{fill:#8a93a6;font-size:12px;text-anchor:middle}.l{fill:#8a93a6;font-size:12px}</style>
+<rect width="1000" height="470" rx="16" fill="#0d1017"/>
+<text x="36" y="52" fill="#eef0f5" font-size="30" font-weight="700">Fabrizio Brollo</text>
+<text x="36" y="78" class="l" style="font-size:14px">full stack · así funciona dialo, en producción</text>
+<text x="964" y="52" text-anchor="end" fill="#8b6bff" font-size="28" font-weight="700">700 ms → 13 ms</text>
+<text x="964" y="78" text-anchor="end" class="l">por mensaje</text>
+<rect x="236" y="112" width="742" height="232" rx="14" fill="none" stroke="#8b6bff" stroke-dasharray="5 6"/>
+<text x="254" y="134" class="l">una VM Linux · Docker Compose</text>
+<path d="M186 228 H262" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#8b6bff"><animateMotion dur="1.2s" repeatCount="indefinite" path="M186 228 H262"/></circle><path d="M392 228 H436" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#8b6bff"><animateMotion dur="1s" repeatCount="indefinite" path="M392 228 H436"/></circle><path d="M566 228 H618" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#8b6bff"><animateMotion dur="1s" repeatCount="indefinite" path="M566 228 H618"/></circle><path d="M788 228 H832" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#8b6bff"><animateMotion dur="0.8s" repeatCount="indefinite" path="M788 228 H832"/></circle>
+<path d="M110 261 V402 H436" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#35c48d"><animateMotion dur="3s" repeatCount="indefinite" path="M110 261 V402 H436"/></circle><path d="M660 261 V402" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#35c48d"><animateMotion dur="1.8s" repeatCount="indefinite" path="M660 261 V402"/></circle><path d="M746 261 V316 H888 V369" fill="none" stroke="#3a4150" stroke-width="1.5"/><circle r="5" fill="#35c48d"><animateMotion dur="2.2s" repeatCount="indefinite" path="M746 261 V316 H888 V369"/></circle>
+<rect x="36" y="195" width="150" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="111" y="224" class="t">cliente</text><text x="111" y="245" class="s">React · Electron</text>
+<rect x="262" y="195" width="130" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="327" y="224" class="t">Caddy</text><text x="327" y="245" class="s">HTTPS</text>
+<rect x="436" y="195" width="130" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="501" y="224" class="t">nginx</text><text x="501" y="245" class="s">front y proxy</text>
+<rect x="618" y="195" width="170" height="66" rx="10" fill="#151922" stroke="#8b6bff" stroke-width="1.5"/><text x="703" y="224" class="t">Node.js</text><text x="703" y="245" class="s">Express · socket.io</text>
+<rect x="832" y="195" width="128" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="896" y="224" class="t">Postgres</text><text x="896" y="245" class="s">Prisma</text>
+<rect x="436" y="369" width="150" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="511" y="398" class="t">LiveKit</text><text x="511" y="419" class="s">voz, video, juego</text>
+<rect x="610" y="369" width="150" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="685" y="398" class="t">OpenAI</text><text x="685" y="419" class="s">moderación, asistente</text>
+<rect x="812" y="369" width="150" height="66" rx="10" fill="#151922" stroke="#2a2f3a" stroke-width="1.5"/><text x="887" y="398" class="t">agentes IA</text><text x="887" y="419" class="s">vía MCP</text>
+<text x="36" y="452" class="l">git push → GitHub Actions → imágenes en Docker Hub → la VM se actualiza sola</text>
+</svg>
