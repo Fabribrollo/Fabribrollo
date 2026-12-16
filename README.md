@@ -2,7 +2,7 @@
 
 # Hola, soy Fabrizio 👋
 
-### Desarrollador Full Stack Junior. Construyo aplicaciones y las dejo en producción.
+### Desarrollador Full Stack Junior · React · Node.js · PostgreSQL · WebRTC · Docker · CI/CD
 
 📍 Cipolletti, Río Negro · Remoto o presencial
 
