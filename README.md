@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hola, soy Fabrizio 👋
+# Hola, soy Fabrizio
 
 ### Desarrollador Full Stack Junior · React · Node.js · PostgreSQL · WebRTC · Docker · CI/CD
 
-📍 Cipolletti, Río Negro · Remoto o presencial
+Cipolletti, Río Negro · Remoto o presencial
 
 [![Email](https://img.shields.io/badge/Email-fabriziobrolloo@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabriziobrolloo@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabrizio_Brollo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fabrizio-brollo-03b964342/)
@@ -14,7 +14,7 @@
 
 ---
 
-## 🚀 Proyecto destacado: dialo
+## Proyecto destacado: dialo
 
 Mensajería y llamadas en tiempo real basada en comunidades. Trabajo final de la carrera, hecho entre tres. **[Probalo](https://dialo.com.ar)** · **[Código](https://github.com/Fabribrollo/dialo)**
 
@@ -26,21 +26,21 @@ Mensajería y llamadas en tiempo real basada en comunidades. Trabajo final de la
 
 **Mi parte:**
 
-- 📞 Llamadas de voz, video y pantalla compartida con LiveKit (WebRTC)
-- 🤖 Moderación y asistente con IA usando las APIs de OpenAI
-- 🎮 Juego remoto en una app de escritorio con Electron
-- 🔌 Servidor MCP para agentes de IA
-- ⚙️ Deploy completo: VM Linux, Docker Compose, nginx, CI/CD, dominio y DNS
-- ⚡ Envío de mensajes de **700 ms a 13 ms**
+- Llamadas de voz, video y pantalla compartida con LiveKit (WebRTC)
+- Moderación y asistente con IA usando las APIs de OpenAI
+- Juego remoto en una app de escritorio con Electron
+- Servidor MCP para agentes de IA
+- Deploy completo: VM Linux, Docker Compose, nginx, CI/CD, dominio y DNS
+- Envío de mensajes de **700 ms a 13 ms**
 
-## 📂 Otros proyectos
+## Otros proyectos
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [**Sukha**](https://github.com/Fabribrollo/Sukha) | Tienda online para un cliente real, con pagos y panel de administración | Astro, Hono, Cloudflare, Mercado Pago |
 | [**POS**](https://github.com/Fabribrollo/POS) | Punto de venta de escritorio para indumentaria | React, Express, SQLite, Electron |
 
-## 🛠️ Habilidades
+## Habilidades
 
 **Desarrollo**
 
@@ -69,10 +69,10 @@ Mensajería y llamadas en tiempo real basada en comunidades. Trabajo final de la
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🎓 Educación
+## Educación
 
 **Técnico Universitario en Desarrollo Web** · Universidad Nacional del Comahue · 2024 a 2026
 
-## 🌎 Idiomas
+## Idiomas
 
 Español nativo · Inglés intermedio-avanzado (trabajé en Estados Unidos)
